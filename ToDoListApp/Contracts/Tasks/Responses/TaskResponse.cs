@@ -1,4 +1,4 @@
-﻿namespace ToDoListApp.Contracts.Responses
+﻿namespace ToDoListApp.Contracts.Tasks.Responses
 {
     public record TaskResponse
     (

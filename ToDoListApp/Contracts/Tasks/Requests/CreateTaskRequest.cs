@@ -1,10 +1,9 @@
-﻿namespace ToDoListApp.Contracts.Requests
+﻿namespace ToDoListApp.Contracts.Tasks.Requests
 {
-    public record UpdateTaskRequest
+    public record CreateTaskRequest
     (
         string Title,
         string Description,
         bool IsCompleted
     );
 }
-

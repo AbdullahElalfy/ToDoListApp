@@ -1,15 +1,15 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 using ToDoListApp.Entites;
 
 
-public class AppDbContext : DbContext
+public class AppDbContext(DbContextOptions<AppDbContext> options) : IdentityDbContext<ApplictionUser>(options)
 {
-    // Constructor that accepts DbContextOptions
-    public AppDbContext(DbContextOptions<AppDbContext> options)
-        : base(options)
-    {
-    }
+
 
     // Define DbSets for your entities
     public DbSet<ToDoTask> ToDoTasks { get; set; }
+
+
+
 }

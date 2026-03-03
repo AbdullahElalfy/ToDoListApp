@@ -1,4 +1,4 @@
-﻿using ToDoListApp.Contracts.Requests;
+﻿using ToDoListApp.Contracts.Tasks.Requests;
 using ToDoListApp.Entites;
 
 namespace ToDoListApp.Services

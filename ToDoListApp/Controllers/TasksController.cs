@@ -1,10 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using ToDoListApp.Contracts.Requests;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using ToDoListApp.Contracts.Tasks.Requests;
 using ToDoListApp.Services;
 
 
 [Route("[controller]")]
 [ApiController]
+[Authorize]
 public class TasksController(ITaskService taskService) : ControllerBase
 {
     private readonly ITaskService taskService = taskService;
